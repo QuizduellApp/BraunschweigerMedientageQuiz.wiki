@@ -16,7 +16,7 @@ Spiel(en)
 
 LoginHandler:
 - Benutzer eingeloggt (True/False)
-- Abfrage welcher Benutzer eingeloggt ist (
+- Abfrage welcher Benutzer eingeloggt ist (Return: Benutzername)
 - 
 
 -> = Neuer Screen mit eigener Activity

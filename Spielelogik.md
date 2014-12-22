@@ -11,6 +11,7 @@
 -Denkbar ist ebenfalls, dass man via Push-Nachricht eine Anfrage sieht. Dafür muss jedoch das Smartphone erlauben, dass Push-Nachrichten gesendet werden.
 
 Datenbankabfrage: 
+
 -Eine Zwischentabelle mit „Offene Spiele“ ist denkbar. Wenn sich ein Benutzer einloggt, wird geschaut, ob in der Tabelle „Offene Spiele“ seine Id vorhanden ist und es werden ihm die Offenen Spiele in der App präsentiert. 
 
 -Freunde: Auf dem Smartphone können wir eine Tabelle mit den IDs der Freunde speichern und lösen die mit dem einloggen bzw. in der Activity aus, indem wir mit „Select Benutzername ... where id = id „ abfragen
@@ -28,6 +29,7 @@ Datenbankabfrage:
 Auswahl Kategorien -> Frage + 4 Antwortmöglichkeiten -> Am Ende Gesamtübersicht, wer welche Frage richtig oder falsch beantwortet hat.
 
 Datenbankabfrage:
+
 -Die Fragen und Antworten stehen in einer Datenbank: Es gibt eine Spalte mit richtiger Antwort ( 1,2,3,4 ). Es werden die Fragen abgefragt mit richtiger Frage. Jede Frage bekommt eine ID, in der sie in der Datenbank stehen. So können die Antwortmöglichkeiten gemixed werden und am Ende kann durch die ID, die richtige Frage rausgecatched werden, in dem wir die ID der Frage mit der Antwort vergleichen ( hoffe dies wird klar und ich habe es mir richtig überlegt :D )
 
 -Es wird gespeichert, welcher Benutzer welche Antwort gegeben hat. So kann in der App gezeigt werden, welcher Benutzer welche Antwort gegeben hat.
@@ -43,6 +45,7 @@ Datenbankabfrage:
 -Falls ein Benutzer schonmal gegen den Spieler gewonnen hat, bekommt er einen Punkt weniger. Dieses wird rekursiv. So ist gegeben, dass ein Benutzer nicht von einem Freund gefeedet wird. Außerdem muss er um zu gewinnen mehr Freunde in das Spiel einladen. So kann eine größere Community erzielt werden.
 
 Datenbankabfrage: 
+
 -Highscore: Der Highscore wird in der Tabelle „Benutzer“ gespeichert.
 
 -Anzahl der Spiele: Es kann aus der Tabelle „Spiel“ gefiltert werden, wie oft ein Benutzer gegen einen anderen Benutzer gespielt hat. In der Tabelle Spiele wird außerdem eine Spalte mit „Sieger“ angelegt. 

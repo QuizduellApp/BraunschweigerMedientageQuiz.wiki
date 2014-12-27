@@ -1,8 +1,16 @@
 ### Spiellogik:
 
+## Wichtige Klassen:
+
+- Season: Klasse zum verwalten, ob ein Benutzer online oder offline ist
+
+## Else TODO
+
+- SQL Injection  
+
 ## Benutzer herausfordern:
 
--Ein User kann eine Freundesliste anlegen, in der er alle Freunde bzw. Spielpartner abspeichern kann.  
+-Ein User kann eine Freundesliste anlegen, in der er alle Freunde bzw. Spielpartner abspeichern kann bzw. löschen kann. In der Freundesliste kann er das Profil des Benutzers sehen und auch diesen herausfordern. Wichtig ist, dass es von beiden Seiten eine Freundschaft sein muss !  
 
 -Benutzer müssen nicht online sein, um Spieleanfragen zu bekommen. Wenn diese Offline sind, wird in der Datenbank oder in einer SQS ( Simple Queue Message ) gespeichert, dass er ein Spielangebot bekommt und sobald er die App startet, sieht er die Anfrage.  
 
@@ -39,6 +47,8 @@ Datenbankabfrage:
 ## Highscore:
 
 -Pro gewonnenes Spiel gibt es 5 Punkte.  
+
+- Beim verlieren werden dem Benutzer 2 Punkte abgezogen. Mindestpunktzahl sind 0 Punkte, sprich es können keine - Punkte entstehen.
 
 -Bei Gleichstand ( beide Benutzer wussten alles ) , bekommt jeder 0 Punkte und als Sieger wird 0 eingetragen !?
 
